@@ -1,0 +1,10 @@
+node_modules
+dist
+*.tsbuildinfo
+.claude/
+
+# Private: keys and exported vaults
+.env*
+!.env.example
+*.local
+wealth-vault-*.json
